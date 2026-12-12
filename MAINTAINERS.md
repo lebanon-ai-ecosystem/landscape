@@ -2,7 +2,7 @@
 
 | Name | Affiliation | GitHub | Role |
 | --- | --- | --- | --- |
-| Ibrahim Haddad | Founder (personal capacity) | [@ibrahimhaddad](https://github.com/ibrahimhaddad) | Lead maintainer |
+| Dr. Ibrahim F. Haddad | Founder (personal capacity) | [@ibrahimhaddad](https://github.com/ibrahimhaddad) | Lead maintainer |
 | TBD | TBD | TBD | Maintainer |
 | TBD | TBD | TBD | Maintainer |
 
